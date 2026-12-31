@@ -2,7 +2,7 @@
 
 Repositorio base para el desarrollo incremental de la **Guía de Prácticas #01** de la asignatura **Seguridad Informática** en la **Universidad Estatal Amazónica (UEA)**.
 
-> **Estado del Proyecto:** **En desarrollo — Entrega 01 (Paso 1 completado).**  
+> **Estado del Proyecto:** [Entrega 01 · Informe, exposición en Teams y evidencias](entregas/entrega-01-fundamentos-y-riesgos/README.md)<br>
 > **Caso de estudio definido:** **GAD Municipal del Cantón Camilo Ponce Enríquez** (Azuay, Ecuador) bajo modalidad mixta (datos públicos oficiales del portal web y LOTAIP noviembre 2026 + modelo académico generado para infraestructura interna).
 
 ---
@@ -48,9 +48,9 @@ Cada informe de avance e informe final debe seguir el formato institucional de l
 
 ## 4. Checklist de las 9 Secciones de la Guía
 
-- [ ] **1. Caracterización del entorno organizacional y activos de información** (1.1–1.5)
-- [ ] **2. Análisis de fundamentos, modelos y estándares de seguridad informática** (2.1–2.4)
-- [ ] **3. Gestión del riesgo, amenazas y vulnerabilidades** (3.1–3.4)
+- [x] **1. Caracterización del entorno organizacional y activos de información** (1.1–1.5)
+- [x] **2. Análisis de fundamentos, modelos y estándares de seguridad informática** (2.1–2.4)
+- [x] **3. Gestión del riesgo, amenazas y vulnerabilidades** (3.1–3.4)
 - [ ] **4. Seguridad para sistemas web** (4.1–4.7)
 - [ ] **5. Seguridad en bases de datos** (5.1–5.6)
 - [ ] **6. Seguridad en redes LAN e inalámbricas** (6.1–6.6)

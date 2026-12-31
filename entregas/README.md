@@ -15,7 +15,7 @@ Cada carpeta de entrega contiene cuatro subdirectorios obligatorios:
 
 | Entrega | Carpeta | Secciones Cubiertas | Estado |
 | :--- | :--- | :--- | :--- |
-| **Entrega 01** | [`entrega-01-fundamentos-y-riesgos/`](./entrega-01-fundamentos-y-riesgos/README.md) | Secciones 1, 2 y 3 (Fundamentos y riesgos) | Pendiente (sin caso de estudio definido) |
+| **Entrega 01** | [`entrega-01-fundamentos-y-riesgos/`](./entrega-01-fundamentos-y-riesgos/README.md) | Secciones 1, 2 y 3 (Fundamentos y riesgos) | Materiales y enlace al video disponibles |
 | **Entrega 02** | [`entrega-02-seguridad-web/`](./entrega-02-seguridad-web/README.md) | Acumulado + Sección 4 (Seguridad para sistemas web / OWASP) | Pendiente |
 | **Entrega 03** | [`entrega-03-seguridad-bases-datos/`](./entrega-03-seguridad-bases-datos/README.md) | Acumulado + Sección 5 (Seguridad en bases de datos / SQLi) | Pendiente |
 | **Entrega 04** | [`entrega-04-redes-y-propuesta-final/`](./entrega-04-redes-y-propuesta-final/README.md) | Acumulado + Secciones 6, 7, 8 y 9 (Redes LAN/Wi-Fi, monitoreo y cierre) | Pendiente |

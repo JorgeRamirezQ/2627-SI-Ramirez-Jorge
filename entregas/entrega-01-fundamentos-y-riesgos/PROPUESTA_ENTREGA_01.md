@@ -1,6 +1,6 @@
 # Propuesta de Trabajo — Entrega 01: Fundamentos, Entorno Organizacional y Gestión de Riesgos
 
-> **Estado:** Borrador de propuesta pendiente de aprobación de los estudiantes antes de generar el contenido técnico.  
+> **Estado:** Propuesta inicial. Los resultados y la exposición se encuentran en el [índice de la entrega](README.md).<br>
 > **Fecha límite EVA:** Domingo **20 de diciembre de 2026, 23:59** (Ecuador continental).  
 > **Valor:** 10 puntos (PII–APE) · **Alcance:** Secciones **1, 2 y 3** de la Guía de Prácticas #01 (solo documental, **sin pruebas ni escaneos**).
 
