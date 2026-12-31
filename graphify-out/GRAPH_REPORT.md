@@ -1,17 +1,18 @@
-# Graph Report - 2627-SI-Ramirez-Jorge  (2026-12-17)
+# Graph Report - 2627-SI-Ramirez-Jorge  (2026-12-30)
 
 ## Corpus Check
-- 8 files · ~6,118 words
+- 17 files · ~17,635 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 18 file(s) not represented in the graph (top: (none) 18)
+- Unclassified: 21 file(s) not represented in the graph (top: (none) 18, .pptx 2, .drawio 1)
+- WARNING: 21 of 42 files seen (50%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 72 nodes · 74 edges · 9 communities
+- 163 nodes · 162 edges · 11 communities
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `60a0f07a`
+- Built from commit: `800bcba8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -21,39 +22,41 @@
 - entregas/README.md
 - 4. Paso a paso con prompts
 - 2627-SI-Ramirez-Jorge — Guía de Prácticas #01 (Seguridad Informática UEA)
-- Entrega 03 — Seguridad en Bases de Datos
-- Entrega 04 — Redes LAN/Wi-Fi, Monitoreo y Propuesta Final
-- Metodología Incremental — Entregas Parciales
-- 5. Paso 4 — Guardar el Primer Avance en GitHub
+- INFORME_AVANCE_01.md
+- INFORME DE AVANCE N° 01 — GUÍA DE PRÁCTICAS #01
+- PARTE I — FUNDAMENTOS, MODELOS Y ESTÁNDARES (SECCIÓN 2)
+- Guion de exposición · Entrega 01
+- DIAPOSITIVAS_AVANCE_01.md
+- Propuesta de Trabajo — Entrega 01: Fundamentos, Entorno Organizacional y Gestión de Riesgos
 
 ## God Nodes (most connected - your core abstractions)
-1. `4. Paso a paso con prompts` - 11 edges
-2. `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)` - 9 edges
-3. `2627-SI-Ramirez-Jorge — Guía de Prácticas #01 (Seguridad Informática UEA)` - 8 edges
-4. `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA` - 8 edges
-5. `6. Paso 5 — Instalar Memoria Persistente con Graphify` - 4 edges
-6. `1. Qué pide la consigna del EVA` - 4 edges
-7. `Metodología Incremental — Entregas Parciales` - 3 edges
-8. `Entrega 01 — Fundamentos y Riesgos` - 3 edges
-9. `Entrega 02 — Seguridad para Sistemas Web` - 3 edges
-10. `Entrega 03 — Seguridad en Bases de Datos` - 3 edges
+1. `Guion de exposición · Entrega 01` - 13 edges
+2. `4. Paso a paso con prompts` - 11 edges
+3. `INFORME DE AVANCE N° 01 — GUÍA DE PRÁCTICAS #01` - 9 edges
+4. `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)` - 9 edges
+5. `2627-SI-Ramirez-Jorge — Guía de Prácticas #01 (Seguridad Informática UEA)` - 8 edges
+6. `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA` - 8 edges
+7. `Propuesta de Trabajo — Entrega 01: Fundamentos, Entorno Organizacional y Gestión de Riesgos` - 6 edges
+8. `PARTE I — FUNDAMENTOS, MODELOS Y ESTÁNDARES (SECCIÓN 2)` - 6 edges
+9. `PARTE II — GESTIÓN DEL RIESGO, AMENAZAS Y VULNERABILIDADES (SECCIÓN 3)` - 6 edges
+10. `01 — Fuentes Públicas y Contexto Organizacional (Sección 1.1 y 1.2)` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
 
-## Communities (9 total, 0 thin omitted)
+## Communities (11 total, 0 thin omitted)
 
 ### Community 0 - "Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)"
-Cohesion: 0.13
-Nodes (13): 1. Requisitos Previos, 2. Paso 1 — Crear y Clonar tu Repositorio, 3. Paso 2 — Analizar la Guía PDF sin Ejecutar Aún la Tarea, 4. Paso 3 — Crear la Estructura para 4 Entregas Parciales e Incrementales, 6.1 Instalar Graphify en tu computador (solo la primera vez), 6.2 Configurar e inicializar Graphify en tu proyecto, 6. Paso 5 — Instalar Memoria Persistente con Graphify, 7. Resultado Esperado (Estructura Base Completa) (+5 more)
+Cohesion: 0.12
+Nodes (16): 1. Requisitos Previos, 2. Paso 1 — Crear y Clonar tu Repositorio, 3. Paso 2 — Analizar la Guía PDF sin Ejecutar Aún la Tarea, 4. Paso 3 — Crear la Estructura para 4 Entregas Parciales e Incrementales, 5. Paso 4 — Guardar el Primer Avance en GitHub, 6.1 Instalar Graphify en tu computador (solo la primera vez), 6.2 Configurar e inicializar Graphify en tu proyecto, 6. Paso 5 — Instalar Memoria Persistente con Graphify (+8 more)
 
 ### Community 1 - "Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA"
-Cohesion: 0.14
+Cohesion: 0.12
 Nodes (14): 1. Qué pide la consigna del EVA, 2. Antes de empezar, 3. Decisión clave: tu organización y cómo tratar los datos, 5. Subir a GitHub y entregar en el EVA, 6. Errores frecuentes, 7. Resumen: de la rúbrica al archivo, Entrega en el EVA, Estructura obligatoria del repositorio (+6 more)
 
 ### Community 2 - "entregas/README.md"
-Cohesion: 0.23
-Nodes (6): Artefactos de la Entrega, Entrega 01 — Fundamentos y Riesgos, Secciones de la Guía Cubiertas, Artefactos de la Entrega, Entrega 02 — Seguridad para Sistemas Web, Secciones de la Guía Cubiertas
+Cohesion: 0.11
+Nodes (15): Artefactos de la Entrega, Entrega 01 — Fundamentos y Riesgos, Secciones de la Guía Cubiertas, Artefactos de la Entrega, Entrega 02 — Seguridad para Sistemas Web, Secciones de la Guía Cubiertas, Artefactos de la Entrega, Entrega 03 — Seguridad en Bases de Datos (+7 more)
 
 ### Community 3 - "4. Paso a paso con prompts"
 Cohesion: 0.18
@@ -63,32 +66,44 @@ Nodes (11): 4. Paso a paso con prompts, Paso 10 — Auditoría contra la rúbric
 Cohesion: 0.25
 Nodes (8): 1. Ficha de la Asignatura y Práctica, 2627-SI-Ramirez-Jorge — Guía de Prácticas #01 (Seguridad Informática UEA), 2. Restricciones Éticas, Académicas y Legales, 3. Formato UEA Requerido para los Informes, 4. Checklist de las 9 Secciones de la Guía, 5. Herramientas Recomendadas en la Guía, 6. Hoja de Ruta Incremental (4 Entregas Parciales), 7. Estructura del Repositorio
 
-### Community 5 - "Entrega 03 — Seguridad en Bases de Datos"
-Cohesion: 0.67
-Nodes (3): Artefactos de la Entrega, Entrega 03 — Seguridad en Bases de Datos, Secciones de la Guía Cubiertas
+### Community 5 - "INFORME_AVANCE_01.md"
+Cohesion: 0.09
+Nodes (17): 01 — Fuentes Públicas y Contexto Organizacional (Sección 1.1 y 1.2), 1. Selección del Entorno Organizacional (1.1), 2. Contexto General de la Organización (1.2), 3. Servicios Municipales y Procesos Críticos Identificados (🟢), 4. Fuentes Públicas Consultadas, 02 — Inventario y Clasificación CID de Activos de Información (Sección 1.3 y 1.4), 1. Escala de Clasificación CID, 2. Inventario de Activos de Información (15 Activos en las 9 Categorías) (+9 more)
 
-### Community 6 - "Entrega 04 — Redes LAN/Wi-Fi, Monitoreo y Propuesta Final"
-Cohesion: 0.67
-Nodes (3): Artefactos de la Entrega, Entrega 04 — Redes LAN/Wi-Fi, Monitoreo y Propuesta Final, Secciones de la Guía Cubiertas
+### Community 6 - "INFORME DE AVANCE N° 01 — GUÍA DE PRÁCTICAS #01"
+Cohesion: 0.11
+Nodes (19): 1. Datos Informativos, 2. Introducción, 3.1 Objetivo General, 3.2 Objetivos Específicos, 3. Objetivos, 4.1 Escenario de Trabajo y Convención de Datos, 4.2 Procedimiento Metodológico, 4. Desarrollo (+11 more)
 
-### Community 7 - "Metodología Incremental — Entregas Parciales"
-Cohesion: 0.67
-Nodes (3): Estructura de cada entrega, Mapa de Entregas, Metodología Incremental — Entregas Parciales
+### Community 7 - "PARTE I — FUNDAMENTOS, MODELOS Y ESTÁNDARES (SECCIÓN 2)"
+Cohesion: 0.12
+Nodes (15): 04 — Fundamentos, Estándares, Controles y Matriz de Riesgos (Secciones 2 y 3), 10. Priorización Justificada y Hoja de Ruta (3.4), 1. Aplicación de los 8 Conceptos de Seguridad al GAD Municipal (2.1), 2. Relación con Modelos y Estándares de Seguridad (2.2), 3. Medidas de Seguridad Física y Lógica Propuestas (2.3), 4. Tabla Relacional Activo–Amenaza–Vulnerabilidad–Impacto–Control (2.4), 5. Justificación de Controles Prioritarios (2.5), 6. Amenazas Internas y Externas Aplicadas al GAD (3.1) (+7 more)
 
-### Community 8 - "5. Paso 4 — Guardar el Primer Avance en GitHub"
-Cohesion: 0.67
-Nodes (3): 5. Paso 4 — Guardar el Primer Avance en GitHub, Opción A — Desde el chat del agente, Opción B — Desde la terminal
+### Community 8 - "Guion de exposición · Entrega 01"
+Cohesion: 0.14
+Nodes (13): 01 · La continuidad de la recaudación municipal, 02 · ¿Qué sabemos del municipio?, 03 · Un pago depende de varios sistemas, 04 · Ocho de los quince activos son críticos, 05 · ¿Dónde queda la copia de respaldo?, 06 · Tres referencias para decidir qué proteger, 07 · Cinco de los catorce riesgos son críticos, 08 · R-01 podría afectar los datos y su copia (+5 more)
+
+### Community 9 - "DIAPOSITIVAS_AVANCE_01.md"
+Cohesion: 0.18
+Nodes (10): Cinco de los catorce riesgos son críticos, ¿Dónde queda la copia de respaldo?, La continuidad de la recaudación municipal, Ocho de los quince activos son críticos, ¿Podemos recuperar un pago?, ¿Qué sabemos del municipio?, R-01 podría afectar los datos y su copia, Tres referencias para decidir qué proteger (+2 more)
+
+### Community 10 - "Propuesta de Trabajo — Entrega 01: Fundamentos, Entorno Organizacional y Gestión de Riesgos"
+Cohesion: 0.22
+Nodes (8): 1. Caso de Estudio Seleccionado, 2. Convención de Etiquetado de Datos y Reglas Éticas, 3. Hallazgos Públicos Verificados (Portal Web + LOTAIP Noviembre 2026), 4. Entregables en Markdown (`.md`) a Generar, 5. Siguientes Pasos para Aprobación, Propuesta de Trabajo — Entrega 01: Fundamentos, Entorno Organizacional y Gestión de Riesgos, Restricciones Obligatorias (Qué NO se incluirá), Resumen del Enfoque
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA` connect `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA` to `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)`, `4. Paso a paso con prompts`?**
-  _High betweenness centrality (0.258) - this node is a cross-community bridge._
+- **Why does `INFORME DE AVANCE N° 01 — GUÍA DE PRÁCTICAS #01` connect `INFORME DE AVANCE N° 01 — GUÍA DE PRÁCTICAS #01` to `INFORME_AVANCE_01.md`?**
+  _High betweenness centrality (0.062) - this node is a cross-community bridge._
 - **Should `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)` be split into smaller, more focused modules?**
-  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
-- **Why does `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)` connect `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)` to `5. Paso 4 — Guardar el Primer Avance en GitHub`?**
-  _High betweenness centrality (0.201) - this node is a cross-community bridge._
+  _Cohesion score 0.125 - nodes in this community are weakly interconnected._
+- **Why does `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA` connect `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA` to `4. Paso a paso con prompts`?**
+  _High betweenness centrality (0.049) - this node is a cross-community bridge._
 - **Should `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Why does `4. Paso a paso con prompts` connect `4. Paso a paso con prompts` to `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA`?**
-  _High betweenness centrality (0.147) - this node is a cross-community bridge._
+  _Cohesion score 0.125 - nodes in this community are weakly interconnected._
+- **Why does `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)` connect `Guía Paso a Paso: Configuración Base del Proyecto de Seguridad Informática (UEA)` to `Guía 2: Cómo Preparar y Entregar la Entrega 01 con Markdown y un Agente de IA`?**
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
+- **Should `entregas/README.md` be split into smaller, more focused modules?**
+  _Cohesion score 0.11428571428571428 - nodes in this community are weakly interconnected._
+- **Should `INFORME_AVANCE_01.md` be split into smaller, more focused modules?**
+  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
