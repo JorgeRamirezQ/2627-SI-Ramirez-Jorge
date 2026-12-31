@@ -1,6 +1,8 @@
 # Entrega 01 — Fundamentos y Riesgos
 
-**Estado:** Pendiente (aún no se ha definido la organización real o ficticia del caso de estudio).
+**Estado:** Propuesta redactada — Caso de estudio: **GAD Municipal del Cantón Camilo Ponce Enríquez** (pendiente de aprobación para iniciar ejecución).
+
+> 📄 **Propuesta de trabajo:** [`PROPUESTA_ENTREGA_01.md`](./PROPUESTA_ENTREGA_01.md)
 
 ## Secciones de la Guía Cubiertas
 

@@ -2,8 +2,8 @@
 
 Repositorio base para el desarrollo incremental de la **Guía de Prácticas #01** de la asignatura **Seguridad Informática** en la **Universidad Estatal Amazónica (UEA)**.
 
-> **Estado del Proyecto:** **Configuración base completada — Caso de estudio NO definido aún.**  
-> Todavía no se ha seleccionado la empresa u organización real o ficticia con la que se trabajará, y **no se han ejecutado actividades técnicas**.
+> **Estado del Proyecto:** **En desarrollo — Entrega 01 (Paso 1 completado).**  
+> **Caso de estudio definido:** **GAD Municipal del Cantón Camilo Ponce Enríquez** (Azuay, Ecuador) bajo modalidad mixta (datos públicos oficiales del portal web y LOTAIP noviembre 2026 + modelo académico generado para infraestructura interna).
 
 ---
 
